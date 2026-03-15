@@ -6,7 +6,7 @@ function App() {
   const [toggle, setToggle] = useState(false);
 
   return (
-    <div className="flex flex-col items-center w-full justify-center h-screen">
+    <div className="flex flex-col p-4 items-center w-full justify-center h-screen">
       {toggle ? (
         <Login setToggle={setToggle} toggle={toggle} />
       ) : (

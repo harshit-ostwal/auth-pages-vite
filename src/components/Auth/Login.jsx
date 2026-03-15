@@ -4,7 +4,7 @@ function Login({ setToggle, toggle }) {
   return (
     <div className="flex flex-col gap-6 items-center justify-center max-w-lg w-full">
       <div className="flex flex-col gap-1 w-full">
-        <h1 className="text-3xl font-medium">Sign in to your account</h1>
+        <h1 className="text-3xl font-medium">Welcome Back! 👋</h1>
         <p className="text-lg text-neutral-400">
           Enter your credentials to access your account.
         </p>
