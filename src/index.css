@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+
+* {
+  font-family: Inter;
+  letter-spacing: -0.04em;
+  font-optical-sizing: auto;
+}
+
+input {
+  border: 1px solid lightgray;
+  padding: 14px;
+  border-radius: 14px;
+}
+
+label {
+  color: #6a7282;
+}
